@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # ShopSense AI
 ## E-Commerce Purchase Intent Prediction using Explainable AI
@@ -83,3 +84,6 @@ not guarantees of customer behaviour.
 ### Author
 
 Prasad2809
+=======
+# ShopSense-AI
+>>>>>>> 884a77eb113d016201f1bbf03bf9dcb8c15fe548

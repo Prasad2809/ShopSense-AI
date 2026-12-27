@@ -1,0 +1,63 @@
+
+# Python environments and cache
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+secrets.json
+credentials.json
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local editor and OS files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+
+# Trained model artifacts
+models/
+*.joblib
+*.pkl
+*.pickle
+*.onnx
+
+# Private/raw data
+data/raw/
+data/private/
+dataset/ecommerce_sessions.csv
+dataset/private/
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated SHAP figures
+reports/figures/
+
+# Personal/private documents
+private/
+personal/

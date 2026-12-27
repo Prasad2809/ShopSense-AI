@@ -1,0 +1,4 @@
+# Install these after the core project runs successfully.
+xgboost>=3.0
+lightgbm>=4.6
+catboost>=1.2

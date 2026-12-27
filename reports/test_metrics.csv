@@ -1,0 +1,2 @@
+selected_model,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,confusion_matrix,test_rows
+Gradient Boosting,0.0024670104643574596,0.5375,0.2535305985205111,1.0,0.40450643776824036,0.9692134616368001,0.8485324865489924,"[[913, 1110], [0, 377]]",2400

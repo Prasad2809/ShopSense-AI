@@ -21,9 +21,8 @@
 | Resource | Link |
 |---|---|
 | GitHub Repository | https://github.com/Prasad2809/ShopSense-AI |
-| Live Dashboard | [Add your deployed Streamlit URL] |
-| API Documentation | [Add your deployed API /docs URL] |
-| Project Report | [Add report link if published] |
+| Live Dashboard | [http://192.168.0.103:8501/] |
+| API Documentation | [(http://127.0.0.1:8000/docs)] |
 
 ## 📌 1. Project Overview
 

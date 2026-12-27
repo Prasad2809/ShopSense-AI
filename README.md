@@ -404,7 +404,7 @@ Example:
 
 ## 👨‍💻 15. Author
 
-**Prasad P. Shinde**
+**Prasad Pradeep Shinde**
 
 Computer Engineering | Machine Learning | Data Science | AI
 
